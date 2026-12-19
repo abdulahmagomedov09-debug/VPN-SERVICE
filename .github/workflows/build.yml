@@ -21,9 +21,9 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
-
-      - name: Accept Android SDK licenses
-        run: yes | sdkmanager --licenses
+        with:
+          accept-android-sdk-licenses: true
+          packages: 'platform-tools'
 
       - name: Install Android SDK
         run: |
