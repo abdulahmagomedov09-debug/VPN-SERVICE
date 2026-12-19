@@ -1,4 +1,8 @@
-.env
+.gradle/
+build/
+**/build/
+local.properties
+*.apk.env
 *.key
 *.pem
 __pycache__/
